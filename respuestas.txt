@@ -1,1 +1,3 @@
-2.Hay un error de concepto sobre 
+2.Hay un error de concepto sobre deberia ser un Get en lugar de Post 
+
+3.falta el return dentro de el map deberia existir un try en el await res.json 
