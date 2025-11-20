@@ -1,3 +1,13 @@
 2.Hay un error de concepto sobre deberia ser un Get en lugar de Post 
 
 3.falta el return dentro de el map deberia existir un try en el await res.json 
+
+preguntas 
+
+1. para indicar que el archivo se ejecuta desde el cliente 
+2. declarar los diseños compartidos sobre las subrutas dentro de una carpeta "component"
+3. se usa los archivos entre []
+4. se suelen utilizar las librerias Zod, Hookforms
+5. sirve para validar los requerimientros dentro de un formulario con el zod y el propio formulario
+6. se utilizan los middleware
+7. Hight Order Component
